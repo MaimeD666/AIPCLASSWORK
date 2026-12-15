@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html lang="ru" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Матрицы и векторы &#8212; документация Matrix </title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=5ecbeea2" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=27fed22d" />
+    <script src="_static/documentation_options.js?v=372fde1a"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/translations.js?v=cd1d70c9"></script>
+    <link rel="index" title="Алфавитный указатель" href="genindex.html" />
+    <link rel="search" title="Поиск" href="search.html" />
+   
+  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="id1">
+<h1>Матрицы и векторы<a class="headerlink" href="#id1" title="Ссылка на этот заголовок">¶</a></h1>
+<section id="module-matrix">
+<span id="id2"></span><h2>Матрицы<a class="headerlink" href="#module-matrix" title="Ссылка на этот заголовок">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="matrix.Matrix">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">matrix.</span></span><span class="sig-name descname"><span class="pre">Matrix</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">data</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#matrix.Matrix" title="Ссылка на это определение">¶</a></dt>
+<dd><p>Матрица с числом строк <code class="docutils literal notranslate"><span class="pre">rows</span></code> и числом столбцов <code class="docutils literal notranslate"><span class="pre">cols</span></code>.</p>
+<p>Копирует строки из <code class="docutils literal notranslate"><span class="pre">data</span></code>. Матрица должна быть непустой, а все строки одинаковой длины.</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="matrix.Matrix.add">
+<span class="sig-name descname"><span class="pre">add</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">other</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#matrix.Matrix.add" title="Ссылка на это определение">¶</a></dt>
+<dd><p>Складывает две матрицы одинакового размера и возвращает новую матрицу.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="matrix.Matrix.multiply">
+<span class="sig-name descname"><span class="pre">multiply</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">other</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#matrix.Matrix.multiply" title="Ссылка на это определение">¶</a></dt>
+<dd><p>Умножает матрицу на <code class="docutils literal notranslate"><span class="pre">other</span></code> справа. Число столбцов первой матрицы должно совпадать с числом строк второй.</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+<section id="module-vector">
+<span id="id3"></span><h2>Векторы<a class="headerlink" href="#module-vector" title="Ссылка на этот заголовок">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="vector.Vector">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">vector.</span></span><span class="sig-name descname"><span class="pre">Vector</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">data</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#vector.Vector" title="Ссылка на это определение">¶</a></dt>
+<dd><p>Вектор-столбец.</p>
+<p>Записывает каждое число из списка <code class="docutils literal notranslate"><span class="pre">data</span></code> в отдельную строку.</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="vector.Vector.multiply">
+<span class="sig-name descname"><span class="pre">multiply</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">other</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#vector.Vector.multiply" title="Ссылка на это определение">¶</a></dt>
+<dd><p>Для двух векторов одинаковой длины возвращает их скалярное произведение. Для матрицы использует обычное матричное умножение.</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+<section id="module-sorting">
+<span id="id4"></span><h2>Сортировка по следу<a class="headerlink" href="#module-sorting" title="Ссылка на этот заголовок">¶</a></h2>
+<dl class="py function">
+<dt class="sig sig-object py" id="sorting.sort_matrices">
+<span class="sig-prename descclassname"><span class="pre">sorting.</span></span><span class="sig-name descname"><span class="pre">sort_matrices</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">matrices</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#sorting.sort_matrices" title="Ссылка на это определение">¶</a></dt>
+<dd><p>Возвращает новый список матриц в порядке возрастания следа.</p>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="sorting.trace">
+<span class="sig-prename descclassname"><span class="pre">sorting.</span></span><span class="sig-name descname"><span class="pre">trace</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">matrix</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#sorting.trace" title="Ссылка на это определение">¶</a></dt>
+<dd><p>Возвращает сумму элементов главной диагонали квадратной матрицы.</p>
+</dd></dl>
+
+</section>
+<section id="id5">
+<h2>Пример<a class="headerlink" href="#id5" title="Ссылка на этот заголовок">¶</a></h2>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">matrix</span><span class="w"> </span><span class="kn">import</span> <span class="n">Matrix</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="n">Matrix</span><span class="p">([[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">b</span> <span class="o">=</span> <span class="n">Matrix</span><span class="p">([[</span><span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">],</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">]])</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="o">.</span><span class="n">data</span>
+<span class="go">[[6, 8], [10, 12]]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span><span class="o">.</span><span class="n">multiply</span><span class="p">(</span><span class="n">b</span><span class="p">)</span><span class="o">.</span><span class="n">data</span>
+<span class="go">[[19, 22], [43, 50]]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">a</span><span class="o">.</span><span class="n">multiply</span><span class="p">(</span><span class="n">Matrix</span><span class="p">([[</span><span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mi">1</span><span class="p">]]))</span><span class="o">.</span><span class="n">data</span>
+<span class="go">[[4], [10]]</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="#">Matrix</a></h1>
+
+
+
+
+
+
+
+
+
+<search id="searchbox" style="display: none" role="search">
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Search"/>
+      <input type="submit" value="Искать" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script><h3>Навигация</h3>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="#">Documentation overview</a><ul>
+  </ul></li>
+</ul>
+</div>
+
+
+
+
+
+
+
+
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="footer">
+      &#169;.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.0.4</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="_sources/index.rst.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

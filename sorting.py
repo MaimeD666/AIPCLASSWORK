@@ -2,6 +2,7 @@ from matrix import Matrix
 
 
 def trace(matrix):
+    """Возвращает сумму элементов главной диагонали квадратной матрицы."""
     if matrix.rows != matrix.cols:
         raise SystemExit(1)
 
@@ -12,6 +13,7 @@ def trace(matrix):
 
 
 def sort_matrices(matrices):
+    """Возвращает новый список матриц в порядке возрастания следа."""
     return sorted(matrices, key=trace)
 
 
