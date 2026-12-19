@@ -1,23 +1,24 @@
-Матрицы и векторы
-=================
+Классы и функции
+================
 
-Матрицы
--------
+:class:`~matrix.Matrix` · :class:`~vector.Vector` · :func:`~sorting.trace` · :func:`~sorting.sort_matrices`
+
+Классы
+------
 
 .. automodule:: matrix
    :members:
-
-Векторы
--------
+   :show-inheritance:
 
 .. automodule:: vector
    :members:
+   :show-inheritance:
 
-Сортировка по следу
--------------------
+Функции
+-------
 
 .. automodule:: sorting
-   :members:
+   :members: trace, sort_matrices
 
 Пример
 ------
@@ -31,3 +32,8 @@
 [[19, 22], [43, 50]]
 >>> a.multiply(Matrix([[2], [1]])).data
 [[4], [10]]
+>>> from sorting import trace, sort_matrices
+>>> trace(a)
+5
+>>> [trace(m) for m in sort_matrices([b, a])]
+[5, 13]

@@ -2,7 +2,12 @@ from matrix import Matrix
 
 
 def trace(matrix):
-    """Возвращает сумму элементов главной диагонали квадратной матрицы."""
+    """Вычисляет след матрицы.
+
+    :param matrix.Matrix matrix: Квадратная матрица.
+    :returns: Сумма элементов главной диагонали.
+    :raises SystemExit: Матрица не квадратная.
+    """
     if matrix.rows != matrix.cols:
         raise SystemExit(1)
 
@@ -13,7 +18,13 @@ def trace(matrix):
 
 
 def sort_matrices(matrices):
-    """Возвращает новый список матриц в порядке возрастания следа."""
+    """Сортирует матрицы по возрастанию следа.
+
+    :param matrices: Список квадратных матриц.
+    :returns: Новый список. Матрицы с одинаковым :func:`следом <trace>`
+        сохраняют исходный порядок.
+    :raises SystemExit: В списке есть неквадратная матрица.
+    """
     return sorted(matrices, key=trace)
 
 

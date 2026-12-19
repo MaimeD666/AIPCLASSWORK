@@ -4,14 +4,24 @@ from matrix import Matrix
 class Vector(Matrix):
     """Вектор-столбец."""
     def __init__(self, data):
-        """Записывает каждое число из списка ``data`` в отдельную строку."""
+        """Записывает каждую координату в отдельную строку.
+
+        :param data: Список координат.
+        :raises SystemExit: Список пуст.
+        """
         column = []
         for number in data:
             column.append([number])
         super().__init__(column)
 
     def multiply(self, other):
-        """Для двух векторов одинаковой длины возвращает их скалярное произведение. Для матрицы использует обычное матричное умножение."""
+        """Вычисляет скалярное произведение двух векторов.
+
+        :param other: Вектор той же длины или матрица.
+        :returns: Для двух векторов — число. Для матрицы — результат
+            :meth:`matrix.Matrix.multiply`.
+        :raises SystemExit: Длины векторов различаются или размеры несовместимы.
+        """
         if not isinstance(other, Vector):
             return super().multiply(other)
 

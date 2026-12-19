@@ -1,7 +1,11 @@
 class Matrix:
     """Матрица с числом строк ``rows`` и числом столбцов ``cols``."""
     def __init__(self, data):
-        """Копирует строки из ``data``. Матрица должна быть непустой, а все строки одинаковой длины."""
+        """Копирует строки матрицы.
+
+        :param data: Список строк.
+        :raises SystemExit: Матрица пустая или длины строк различаются.
+        """
         if len(data) == 0 or len(data[0]) == 0:
             raise SystemExit(1)
 
@@ -15,7 +19,13 @@ class Matrix:
             self.data.append(list(row))
 
     def add(self, other):
-        """Складывает две матрицы одинакового размера и возвращает новую матрицу."""
+        """Складывает матрицы поэлементно.
+
+        :param Matrix other: Матрица того же размера.
+        :returns: Новая матрица с суммой элементов на каждой позиции.
+        :rtype: Matrix
+        :raises SystemExit: Размеры матриц различаются.
+        """
         if self.rows != other.rows or self.cols != other.cols:
             raise SystemExit(1)
 
@@ -29,7 +39,14 @@ class Matrix:
         return Matrix(result)
 
     def multiply(self, other):
-        """Умножает матрицу на ``other`` справа. Число столбцов первой матрицы должно совпадать с числом строк второй."""
+        """Умножает матрицу на ``other`` справа.
+
+        :param Matrix other: Второй множитель.
+        :returns: Матрица произведения.
+        :rtype: Matrix
+        :raises SystemExit: Число столбцов первой матрицы не совпадает
+            с числом строк второй.
+        """
         if self.cols != other.rows:
             raise SystemExit(1)
 
